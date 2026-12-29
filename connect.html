@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>JeweloraCraft — Connect with us</title>
+<meta name="description" content="Handmade gold-plated jewellery from Pakistan. Order on WhatsApp, follow us on Instagram and Facebook, or visit our online store.">
+<meta name="theme-color" content="#0A0A0A">
+<meta property="og:title" content="JeweloraCraft — Connect with us">
+<meta property="og:description" content="Handmade gold-plated jewellery from Pakistan. Order on WhatsApp, Instagram, Facebook or our online store.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://jeweloracraft.pages.dev/connect">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0A0A0A; --panel:#121212; --panel-2:#161616; --border:#262626;
+    --gold:#D4AF37; --gold-soft:#E6C766; --text:#F2F0EA; --muted:#8A8A8A;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    min-height:100vh; min-height:100dvh;
+    background:radial-gradient(ellipse 80% 55% at 50% 0%, #211a0e 0%, var(--bg) 62%) , var(--bg);
+    color:var(--text); font-family:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif;
+    -webkit-font-smoothing:antialiased; line-height:1.4;
+    display:flex; justify-content:center;
+    padding:max(36px,env(safe-area-inset-top)) 18px max(32px,env(safe-area-inset-bottom));
+  }
+  main{width:100%;max-width:440px}
+  a{color:inherit;text-decoration:none}
+
+  /* header */
+  header{text-align:center;margin-bottom:30px}
+  .mark{
+    width:92px;height:92px;margin:0 auto 18px;border-radius:50%;
+    display:flex;align-items:center;justify-content:center; background:#0d0d0d;
+    border:1px solid rgba(212,175,55,.55);
+    box-shadow:0 0 0 6px rgba(212,175,55,.06), 0 10px 40px rgba(212,175,55,.12);
+    font-family:'Playfair Display',Georgia,serif;font-weight:600;font-size:38px;letter-spacing:-1px;
+  }
+  .mark span:first-child{color:var(--text)} .mark span:last-child{color:var(--gold);margin-left:-2px}
+  h1{font-family:'Playfair Display',Georgia,serif;font-weight:600;font-size:34px;letter-spacing:-.2px}
+  h1 em{font-style:normal;color:var(--gold)}
+  .tag{margin-top:8px;font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-soft)}
+  .rule{width:44px;height:2px;background:var(--gold);margin:20px auto 0;border-radius:2px}
+
+  /* link list */
+  .links{display:flex;flex-direction:column;gap:12px}
+  .link{
+    display:flex;align-items:center;gap:16px;min-height:68px;padding:12px 18px 12px 14px;
+    background:var(--panel);border:1px solid var(--border);border-radius:16px;
+    transition:border-color .2s, background .2s, transform .15s;
+  }
+  .link:hover{border-color:rgba(212,175,55,.6);background:var(--panel-2)}
+  .link:active{transform:scale(.985)}
+  .link:focus-visible,.save:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+  .ico{
+    flex:none;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;
+    border:1px solid rgba(212,175,55,.45);color:var(--gold);background:rgba(212,175,55,.06);
+  }
+  .ico svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+  .ico svg .f{fill:currentColor;stroke:none}
+  .txt{flex:1;min-width:0}
+  .txt b{display:block;font-weight:600;font-size:15.5px}
+  .txt small{display:block;margin-top:2px;font-size:13px;color:var(--muted);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .arrow{flex:none;color:var(--muted);transition:color .2s, transform .2s}
+  .arrow svg{width:18px;height:18px;display:block;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+  .link:hover .arrow{color:var(--gold);transform:translateX(3px)}
+
+  /* primary (WhatsApp) */
+  .link.primary{background:linear-gradient(135deg,#E6C766,#D4AF37 55%,#B8902A);border-color:transparent;color:#111}
+  .link.primary .ico{border-color:rgba(10,10,10,.35);color:#111;background:rgba(10,10,10,.08)}
+  .link.primary .txt small{color:rgba(10,10,10,.68)}
+  .link.primary .arrow{color:rgba(10,10,10,.65)}
+  .link.primary:hover{filter:brightness(1.05);border-color:transparent}
+  .link.primary:hover .arrow{color:#111}
+
+  .save{
+    width:100%;margin-top:22px;padding:15px;border-radius:999px;cursor:pointer;
+    background:transparent;border:1px solid var(--border);color:var(--text);
+    font:500 14px 'Inter',system-ui,sans-serif;letter-spacing:.02em;
+    display:flex;align-items:center;justify-content:center;gap:10px;transition:border-color .2s,color .2s;
+  }
+  .save:hover{border-color:var(--gold);color:var(--gold)}
+  .save svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+
+  footer{margin-top:34px;text-align:center;font-size:12px;color:var(--muted);line-height:1.8}
+  footer .sep{color:var(--gold);padding:0 6px}
+
+  @media (prefers-reduced-motion:no-preference){
+    header,.link,.save,footer{opacity:0;transform:translateY(10px);animation:in .6s cubic-bezier(.2,.7,.2,1) forwards}
+    .link:nth-child(1){animation-delay:.08s}.link:nth-child(2){animation-delay:.14s}.link:nth-child(3){animation-delay:.2s}
+    .link:nth-child(4){animation-delay:.26s}.link:nth-child(5){animation-delay:.32s}.link:nth-child(6){animation-delay:.38s}
+    .save{animation-delay:.46s}footer{animation-delay:.52s}
+    @keyframes in{to{opacity:1;transform:none}}
+  }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="mark" aria-hidden="true"><span>J</span><span>C</span></div>
+    <h1>Jewelora<em>Craft</em></h1>
+    <p class="tag">Handmade Jewellery · Pakistan</p>
+    <div class="rule"></div>
+  </header>
+
+  <nav class="links" aria-label="Contact and social links">
+    <a class="link primary" href="https://wa.me/923484341001?text=Hello%20JeweloraCraft%2C%20I%27d%20like%20to%20place%20an%20order." target="_blank" rel="noopener">
+      <span class="ico"><svg viewBox="0 0 24 24"><path d="M20.5 11.7a8.5 8.5 0 0 1-12.6 7.4L3.5 20.5l1.4-4.3a8.5 8.5 0 1 1 15.6-4.5z"/><path d="M9.2 8.6c.3 2.6 2.7 5.1 5.6 5.8l1.2-1.2-2-1-.8.7c-.9-.4-1.7-1.2-2.1-2.1l.7-.8-1-2z"/></svg></span>
+      <span class="txt"><b>Order on WhatsApp</b><small>0348 4341001</small></span>
+      <span class="arrow"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></span>
+    </a>
+
+    <a class="link" href="https://jeweloracraft.pages.dev" target="_blank" rel="noopener">
+      <span class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="3.8" ry="9"/><path d="M3 12h18"/></svg></span>
+      <span class="txt"><b>Shop Online</b><small>jeweloracraft.pages.dev</small></span>
+      <span class="arrow"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></span>
+    </a>
+
+    <a class="link" href="https://www.instagram.com/jeweloracraft/" target="_blank" rel="noopener">
+      <span class="ico"><svg viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle class="f" cx="17.3" cy="6.7" r="1.1"/></svg></span>
+      <span class="txt"><b>Instagram</b><small>@jeweloracraft</small></span>
+      <span class="arrow"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></span>
+    </a>
+
+    <a class="link" href="https://www.facebook.com/profile.php?id=61598048369523" target="_blank" rel="noopener">
+      <span class="ico"><svg viewBox="0 0 24 24"><path d="M14 8.5h2.5V5H14c-2.2 0-3.7 1.6-3.7 3.8v1.9H8v3.5h2.3V21h3.6v-6.8h2.5l.5-3.5h-3V9c0-.3.2-.5.1-.5z"/></svg></span>
+      <span class="txt"><b>Facebook</b><small>JeweloraCraft</small></span>
+      <span class="arrow"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></span>
+    </a>
+
+    <a class="link" href="mailto:jewelroacraft@gmail.com">
+      <span class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="5.5" width="18" height="13" rx="2.5"/><path d="M3.8 7l8.2 6.2L20.2 7"/></svg></span>
+      <span class="txt"><b>Email</b><small>jewelroacraft@gmail.com</small></span>
+      <span class="arrow"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></span>
+    </a>
+
+    <a class="link" href="tel:+923484341001">
+      <span class="ico"><svg viewBox="0 0 24 24"><path d="M5 4.5h3.4l1.6 4-2 1.3a11 11 0 0 0 5.2 5.2l1.3-2 4 1.6V18a2 2 0 0 1-2.2 2A15.500 15.500 0 0 1 3 6.700 2 2 0 0 1 5 4.500z"/></svg></span>
+      <span class="txt"><b>Call us</b><small>0348 4341001</small></span>
+      <span class="arrow"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></span>
+    </a>
+  </nav>
+
+  <button class="save" type="button" id="save">
+    <svg viewBox="0 0 24 24"><path d="M12 4v11M7.500 10.500 12 15l4.500-4.500M5 19.500h14"/></svg>
+    Save to contacts
+  </button>
+
+  <footer>
+    Handcrafted in Pakistan<span class="sep">·</span>Free delivery over PKR 10,000<br>
+    © 2026 JeweloraCraft
+  </footer>
+</main>
+
+<script>
+  // "Save to contacts" — builds a vCard in the browser, no server needed
+  document.getElementById('save').addEventListener('click', function () {
+    var vcf = [
+      'BEGIN:VCARD','VERSION:3.0',
+      'FN:JeweloraCraft','ORG:JeweloraCraft',
+      'NOTE:Handmade gold-plated jewellery from Pakistan',
+      'TEL;TYPE=CELL,VOICE:+923484341001',
+      'EMAIL;TYPE=INTERNET:jewelroacraft@gmail.com',
+      'URL:https://jeweloracraft.pages.dev',
+      'URL;TYPE=Instagram:https://www.instagram.com/jeweloracraft/',
+      'END:VCARD'
+    ].join('\r\n');
+    var blob = new Blob([vcf], { type: 'text/vcard' });
+    var a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = 'JeweloraCraft.vcf';
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(function () { URL.revokeObjectURL(a.href); }, 1000);
+  });
+</script>
+</body>
+</html>
